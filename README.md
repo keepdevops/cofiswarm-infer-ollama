@@ -5,13 +5,10 @@ Cofiswarm component: `infer-ollama`.
 - Layout: [REPO-STANDARD-LAYOUT](https://github.com/keepdevops/cofiswarm-docs/blob/main/REPO-STANDARD-LAYOUT.md)
 - Migration: [MIGRATION-SPRINTS](https://github.com/keepdevops/cofiswarm-docs/blob/main/MIGRATION-SPRINTS.md)
 
-## FHS paths
+## Paths
 
-| Path | Purpose |
-|------|---------|
-| `/etc/cofiswarm/infer-ollama/` | config |
-| `/var/lib/cofiswarm/infer-ollama/` | state |
-| `/var/log/cofiswarm/infer-ollama/` | logs |
+Reads no config, state or log paths of its own. Tests use the XDG-shaped
+sandbox under `test/standalone/` (`config/`, `share/`, `state/`).
 
 ## Test
 
